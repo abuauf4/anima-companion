@@ -41,7 +41,11 @@ function buildProblemDescription(problem: {
     ? `${problem.description} Temukan suplemen ${problem.name} untuk kucing & anjing dari Anima Companion — Felcover+, Sioren, Forevet, terdaftar BPOM.`
     : `Temukan suplemen ${problem.name} untuk kucing & anjing dari Anima Companion — Felcover+, Sioren, Forevet, terdaftar BPOM. Tersedia di 400+ klinik hewan seluruh Indonesia.`;
   if (base.length <= 160) return base;
-  return base.slice(0, 157).rsplit(" ", 1)[0] + "…";
+  // Potong di batas kata: cari spasi terakhir dalam 158 karakter pertama
+  // (158 dipilih supaya kedelapan problem mendarat di 150–160 karakter).
+  const cut = base.slice(0, 158);
+  const lastSpace = cut.lastIndexOf(" ");
+  return (lastSpace > 0 ? cut.slice(0, lastSpace) : cut) + "…";
 }
 
 export async function generateStaticParams() {
