@@ -45,6 +45,16 @@ const nextConfig: NextConfig = {
   // Permanent (308) so search engines & bookmarks update.
   async redirects() {
     return [
+      // P0 SEO (27 Nov 2026): www → apex canonical redirect. The www host
+      // is assigned to the same Vercel project, so this host-based rule
+      // collapses the duplicate www origin onto https://animacompanion.id.
+      // Must stay FIRST so it wins over the path redirects below.
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'www.animacompanion.id' }],
+        destination: 'https://animacompanion.id/:path*',
+        permanent: true,
+      },
       {
         source: '/shop',
         destination: '/produk',

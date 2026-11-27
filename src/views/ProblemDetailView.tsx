@@ -21,12 +21,21 @@ const PROBLEM_ICONS: Record<string, any> = {
   harian: Sun,
 }
 
-export function ProblemDetailView({ slug }: { slug: string }) {
+export function ProblemDetailView({ slug, initialData }: { slug: string; initialData?: { problem: Problem; products: Product[] } | null }) {
   const { navigate } = useHashRouter()
-  const [data, setData] = useState<{ problem: Problem; products: Product[] } | null>(null)
-  const [loading, setLoading] = useState(true)
+  // P0 SEO (27 Nov 2026): the server page passes the problem + products
+  // as initialData, so the H1/content render on the server — no client
+  // fetch + skeleton on first paint. The fetch below is only a fallback
+  // when no initial data is passed.
+  const [data, setData] = useState<{ problem: Problem; products: Product[] } | null>(initialData ?? null)
+  const [loading, setLoading] = useState(!initialData)
 
   useEffect(() => {
+    if (initialData) {
+      setData(initialData)
+      setLoading(false)
+      return
+    }
     setLoading(true)
     fetch(`/api/problems?slug=${slug}`)
       .then((r) => {
@@ -36,7 +45,7 @@ export function ProblemDetailView({ slug }: { slug: string }) {
       .then((d) => setData(d))
       .catch(() => setData(null))
       .finally(() => setLoading(false))
-  }, [slug])
+  }, [slug, initialData])
 
   if (loading) {
     return (
@@ -125,11 +134,16 @@ export function ProblemDetailView({ slug }: { slug: string }) {
           <p className="text-muted-foreground">Belum ada produk untuk kategori ini</p>
         </div>
       ) : (
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-          {products.map((p) => (
-            <ProductCard key={p.id} product={p} />
-          ))}
-        </div>
+        <>
+          {/* P0 SEO (27 Nov 2026): visible H2 so problem pages have a real
+              heading structure in the server HTML (H1 + H2). */}
+          <h2 className="mb-4 text-xl font-bold">Produk untuk {problem.name}</h2>
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+            {products.map((p) => (
+              <ProductCard key={p.id} product={p} />
+            ))}
+          </div>
+        </>
       )}
     </div>
   )

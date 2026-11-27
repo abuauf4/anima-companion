@@ -23,12 +23,16 @@ import { motion } from 'framer-motion'
 import { getIngredients, type Ingredient } from '@/lib/ingredients-data'
 import { Leaf, Bone, Eye, Sun, Activity, Droplet } from 'lucide-react'
 
-export function ProductDetailView({ slug }: { slug: string }) {
+export function ProductDetailView({ slug, initialData }: { slug: string; initialData?: { product: Product; related: Product[] } | null }) {
   const { navigate } = useHashRouter()
   const addItem = useCartStore((s) => s.addItem)
   const toggleWishlist = useWishlistStore((s) => s.toggleItem)
-  const [data, setData] = useState<{ product: Product; related: Product[] } | null>(null)
-  const [loading, setLoading] = useState(true)
+  // P0 SEO (27 Nov 2026): the server page passes the full product +
+  // related products as initialData, so the H1/content render on the
+  // server — no client fetch + skeleton on first paint. The fetch below
+  // is only a fallback when no initial data is passed.
+  const [data, setData] = useState<{ product: Product; related: Product[] } | null>(initialData ?? null)
+  const [loading, setLoading] = useState(!initialData)
   const [quantity, setQuantity] = useState(1)
   const [activeImage, setActiveImage] = useState(0)
   const [added, setAdded] = useState(false)
@@ -46,6 +50,14 @@ export function ProductDetailView({ slug }: { slug: string }) {
   )
 
   useEffect(() => {
+    if (initialData) {
+      setData(initialData)
+      setActiveImage(0)
+      setQuantity(1)
+      setSelectedVariantId(null)
+      setLoading(false)
+      return
+    }
     setLoading(true)
     fetch(`/api/products?slug=${slug}`)
       .then((r) => {
@@ -65,7 +77,7 @@ export function ProductDetailView({ slug }: { slug: string }) {
       })
       .catch(() => setData(null))
       .finally(() => setLoading(false))
-  }, [slug])
+  }, [slug, initialData])
 
   if (loading) {
     return (
