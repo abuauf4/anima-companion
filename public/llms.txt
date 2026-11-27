@@ -1,1 +1,33 @@
-IyBBbmltYSBDb21wYW5pb24KCj4gQW5pbWEgQ29tcGFuaW9uIChQVCBTdXRhbiBWZXQgTWVkaWthKSDigJQgc3VwbGVtZW4gJiB2aXRhbWluIGhld2FuIHBlbGloYXJhYW4gcHJlbWl1bSB1bnR1ayBrdWNpbmcgZGFuIGFuamluZy4gQnJhbmQ6IEZlbGNvdmVyKywgU2lvcmVuLCBGb3JldmV0LiBQcm9kdWsgdGVyZGFmdGFyIEJQT00sIHRlcnVqaSBrbGluaXMsIGRpZm9ybXVsYXNpa2FuIGJlcnNhbWEgZG9rdGVyIGhld2FuLiBUZXJzZWRpYSBkaSA0MDArIGtsaW5payBoZXdhbiBzZWx1cnVoIEluZG9uZXNpYS4KCiMjIFBhZ2VzCgotIFtCZXJhbmRhXShodHRwczovL2FuaW1hY29tcGFuaW9uLmlkLykKLSBbU2VtdWEgUHJvZHVrXShodHRwczovL2FuaW1hY29tcGFuaW9uLmlkL3Byb2R1aykKLSBbU2hvcCBieSBQcm9ibGVtXShodHRwczovL2FuaW1hY29tcGFuaW9uLmlkL3Byb2JsZW0pCi0gW1RlbnRhbmddKGh0dHBzOi8vYW5pbWFjb21wYW5pb24uaWQvdGVudGFuZykKLSBbS29udGFrXShodHRwczovL2FuaW1hY29tcGFuaW9uLmlkL2tvbnRhaykKCiMjIFByb2R1Y3RzCgotIFtGZWxjb3ZlcisgSW1tdW5lIFN0aW11bGFudF0oaHR0cHM6Ly9hbmltYWNvbXBhbmlvbi5pZC9wcm9kdWsvZmVsY292ZXItcGx1cy1pbW11bmUtc3RpbXVsYW50KQotIFtGb3JldmV0IFN0cmVzcyBNYW5hamVtZW5dKGh0dHBzOi8vYW5pbWFjb21wYW5pb24uaWQvcHJvZHVrL2ZvcmV2ZXQtc3RyZXNzLW1hbmFqZW1lbikKLSBbU2lvcmVuIEJvb3N0ZXIrXShodHRwczovL2FuaW1hY29tcGFuaW9uLmlkL3Byb2R1ay9zaW9yZW4tYm9vc3Rlci1wbHVzKQotIFtTaW9yZW4gRmlzaCBPaWxdKGh0dHBzOi8vYW5pbWFjb21wYW5pb24uaWQvcHJvZHVrL3Npb3Jlbi1maXNoLW9pbCkKLSBbU2lvcmVuIEZsdSBTdXBwb3J0K10oaHR0cHM6Ly9hbmltYWNvbXBhbmlvbi5pZC9wcm9kdWsvc2lvcmVuLWZsdS1zdXBwb3J0LXBsdXMpCi0gW1Npb3JlbiBDYXQgU3VwcGxlbWVudCDigJQgTmFmc3UgTWFrYW5dKGh0dHBzOi8vYW5pbWFjb21wYW5pb24uaWQvcHJvZHVrL3Npb3Jlbi1uYWZzdS1tYWthbikKLSBbU2lvcmVuIFBldCBPZG9yIFhdKGh0dHBzOi8vYW5pbWFjb21wYW5pb24uaWQvcHJvZHVrL3Npb3Jlbi1wZXQtb2Rvci14KQotIFtTaW9yZW4gU2tpbiAmIENvYXRdKGh0dHBzOi8vYW5pbWFjb21wYW5pb24uaWQvcHJvZHVrL3Npb3Jlbi1za2luLWNvYXQpCgojIyBTaG9wIGJ5IFByb2JsZW0KCi0gW0J1bHUgZGFuIEt1bGl0XShodHRwczovL2FuaW1hY29tcGFuaW9uLmlkL3Byb2JsZW0vYnVsdS1kYW4ta3VsaXQpCi0gW0hhcmlhbl0oaHR0cHM6Ly9hbmltYWNvbXBhbmlvbi5pZC9wcm9ibGVtL2hhcmlhbikKLSBbSW11bml0YXNdKGh0dHBzOi8vYW5pbWFjb21wYW5pb24uaWQvcHJvYmxlbS9pbXVuaXRhcykKLSBbTWF0YV0oaHR0cHM6Ly9hbmltYWNvbXBhbmlvbi5pZC9wcm9ibGVtL21hdGEpCi0gW05hZnN1IE1ha2FuXShodHRwczovL2FuaW1hY29tcGFuaW9uLmlkL3Byb2JsZW0vbmFmc3UtbWFrYW4pCi0gW1BlbmNlcm5hYW5dKGh0dHBzOi8vYW5pbWFjb21wYW5pb24uaWQvcHJvYmxlbS9wZW5jZXJuYWFuKQotIFtSZWNvdmVyeV0oaHR0cHM6Ly9hbmltYWNvbXBhbmlvbi5pZC9wcm9ibGVtL3JlY292ZXJ5KQotIFtUdWxhbmcgZGFuIFNlbmRpXShodHRwczovL2FuaW1hY29tcGFuaW9uLmlkL3Byb2JsZW0vdHVsYW5nLWRhbi1zZW5kaSkK
+# Anima Companion
+
+> Anima Companion (PT Sutan Vet Medika) — suplemen & vitamin hewan peliharaan premium untuk kucing dan anjing. Brand: Felcover+, Sioren, Forevet. Produk terdaftar BPOM, teruji klinis, diformulasikan bersama dokter hewan. Tersedia di 400+ klinik hewan seluruh Indonesia.
+
+## Pages
+
+- [Beranda](https://animacompanion.id/)
+- [Semua Produk](https://animacompanion.id/produk)
+- [Shop by Problem](https://animacompanion.id/problem)
+- [Tentang](https://animacompanion.id/tentang)
+- [Kontak](https://animacompanion.id/kontak)
+
+## Products
+
+- [Felcover+ Immune Stimulant](https://animacompanion.id/produk/felcover-plus-immune-stimulant)
+- [Forevet Stress Manajemen](https://animacompanion.id/produk/forevet-stress-manajemen)
+- [Sioren Booster+](https://animacompanion.id/produk/sioren-booster-plus)
+- [Sioren Fish Oil](https://animacompanion.id/produk/sioren-fish-oil)
+- [Sioren Flu Support+](https://animacompanion.id/produk/sioren-flu-support-plus)
+- [Sioren Cat Supplement — Nafsu Makan](https://animacompanion.id/produk/sioren-nafsu-makan)
+- [Sioren Pet Odor X](https://animacompanion.id/produk/sioren-pet-odor-x)
+- [Sioren Skin & Coat](https://animacompanion.id/produk/sioren-skin-coat)
+
+## Shop by Problem
+
+- [Bulu dan Kulit](https://animacompanion.id/problem/bulu-dan-kulit)
+- [Harian](https://animacompanion.id/problem/harian)
+- [Imunitas](https://animacompanion.id/problem/imunitas)
+- [Mata](https://animacompanion.id/problem/mata)
+- [Nafsu Makan](https://animacompanion.id/problem/nafsu-makan)
+- [Pencernaan](https://animacompanion.id/problem/pencernaan)
+- [Recovery](https://animacompanion.id/problem/recovery)
+- [Tulang dan Sendi](https://animacompanion.id/problem/tulang-dan-sendi)
